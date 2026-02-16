@@ -141,7 +141,7 @@ Using background jobs makes your APIs:
 To understand the full architecture and reasoning behind this
 implementation, read the complete tutorial:
 
-👉 Add your article link here
+👉 [How to Build Reliable Background Jobs in Express with TypeScript and QStash](https://thereliabledev.hashnode.dev/how-to-build-reliable-background-jobs-in-express-with-typescript-and-qstash?showSharer=true)
 
 ------------------------------------------------------------------------
 
